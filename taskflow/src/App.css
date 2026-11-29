@@ -1,0 +1,126 @@
+
+#root {
+  min-height: 100vh;
+}
+
+.app-container {
+  width: min(680px, 92%);
+  margin: 60px auto;
+}
+
+.app-header {
+  margin-bottom: 32px;
+}
+
+.app-header h1 {
+  font-size: 36px;
+  font-weight: 800;
+  margin-bottom: 8px;
+  color: #292929;
+}
+
+.app-header p {
+  color: #888;
+  margin: 0;
+}
+
+.app-container form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.app-container input[type="text"] {
+  flex: 1;
+  min-width: 0;
+  padding: 13px 16px;
+  border: 1px solid #e5e1d8;
+  border-radius: 10px;
+  outline: none;
+  background: white;
+}
+
+.app-container input[type="text"]:focus {
+  border-color: #e99a48;
+}
+
+.app-container button {
+  padding: 11px 16px;
+  border: none;
+  border-radius: 9px;
+  background: #e99a48;
+  color: white;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.app-container button:hover {
+  background: #d98532;
+}
+
+.app-container button:disabled {
+  background: #d9d4ca;
+  cursor: default;
+}
+
+.app-container ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+.app-container li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  margin-bottom: 10px;
+  background: white;
+  border: 1px solid #eeeae2;
+  border-radius: 12px;
+}
+
+.app-container li span {
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+
+.app-container li button {
+  padding: 8px 12px;
+  font-size: 12px;
+}
+
+.app-container li button:last-child {
+  background: #e8e3db;
+  color: #555;
+}
+
+.app-container li button:last-child:hover {
+  background: #d9d1c5;
+}
+
+.app-container input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #e99a48;
+  cursor: pointer;
+}
+
+.app-container > p {
+  color: #777;
+  font-size: 14px;
+}
+
+@media (max-width: 480px) {
+  .app-container {
+    margin: 35px auto;
+  }
+
+  .app-header h1 {
+    font-size: 30px;
+  }
+
+  .app-container li {
+    flex-wrap: wrap;
+  }
+}
